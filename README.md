@@ -116,7 +116,7 @@ This project was built as part of my B.Tech AIML curriculum to demonstrate:
 
 ## 📄 License
 
-MIT License - see LICENSE file
+<!-- - MIT License - see LICENSE file -->
 
 ---
 
